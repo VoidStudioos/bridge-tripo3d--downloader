@@ -1,5 +1,7 @@
 # Bridge 3D Studio (`bridge-tripo3d--downloader`)
 
+[نسخه فارسی (Persian README)](README.fa.md)
+
 Chrome Manifest V3 extension manifest scaffold for **Bridge 3D Studio**, intended for discovering permitted 3D assets and inspecting, converting, and exporting local meshes.
 
 ## Current Status
